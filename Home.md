@@ -100,10 +100,10 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 
 # ISSUES
 
-[Unable to start MySQL server](http://stackoverflow.com/questions/20166952/unable-to-start-mysql-server)
-[How to get a list of MySQL user accounts](http://stackoverflow.com/questions/1135245/how-to-get-a-list-of-mysql-user-accounts)
-[MANUAL Ruby on Rails - Installation -> not preferred](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm)
-[Can't access RubyGems - possibly due to SSL?](http://stackoverflow.com/questions/27364008/cant-access-rubygems-possibly-due-to-ssl)
-[The SSL_connect returned=1 errno=0 state=SSLv3 read server certificate-Error on Ruby for Windows](https://gist.github.com/eyecatchup/20a494dff3094059d71d)
-[migrate_from_trac.rake dont work -> eLvErDe SOLUTION](http://www.redmine.org/issues/20943)
-[Alternative Guide for Trac2Redmine](http://stackoverflow.com/questions/37924919/migrating-from-trac-to-redmine-trac2redmine)
+* [Unable to start MySQL server](http://stackoverflow.com/questions/20166952/unable-to-start-mysql-server)
+* [How to get a list of MySQL user accounts](http://stackoverflow.com/questions/1135245/how-to-get-a-list-of-mysql-user-accounts)
+* [MANUAL Ruby on Rails - Installation -> not preferred](https://www.tutorialspoint.com/ruby-on-rails/rails-installation.htm)
+* [Can't access RubyGems - possibly due to SSL?](http://stackoverflow.com/questions/27364008/cant-access-rubygems-possibly-due-to-ssl)
+* [The SSL_connect returned=1 errno=0 state=SSLv3 read server certificate-Error on Ruby for Windows](https://gist.github.com/eyecatchup/20a494dff3094059d71d)
+* [migrate_from_trac.rake dont work -> eLvErDe SOLUTION](http://www.redmine.org/issues/20943)
+* [Alternative Guide for Trac2Redmine](http://stackoverflow.com/questions/37924919/migrating-from-trac-to-redmine-trac2redmine)
