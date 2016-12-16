@@ -1,6 +1,6 @@
 # Welcome to the Trac2Redmine wiki!
 
-The current installation instructions [here:](http://www.redmine.org/projects/redmine/wiki/RedmineInstall) don't quite work for a fresh install on windows machines. You will hit all sorts of time consuming error messages.
+The current installation instructions here -> [RedmineInstall](http://www.redmine.org/projects/redmine/wiki/RedmineInstall) don't quite work for a fresh install on windows machines. You will hit all sorts of time consuming error messages.
 
 So below is the installation procedure that works for Windows!
 
