@@ -1,44 +1,68 @@
 # Welcome to the Trac2Redmine wiki!
 
-The current installation instructions here -> [RedmineInstall](http://www.redmine.org/projects/redmine/wiki/RedmineInstall) don't quite work for a fresh install on windows machines. You will hit all sorts of time consuming error messages.
+The current installation instructions here -> [RedmineInstall](http://www.redmine.org/projects/redmine/wiki/RedmineInstall) don't quite work for a fresh install on windows machines. 
+
+You will hit all sorts of time consuming error messages.
 
 So below is the installation procedure that works for Windows!
 
 [Install Git](http://git-scm.com/download/win) - make sure you choose the option to add Git to Path
+
 [Install Ruby 1.9.3](https://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p648-x64.exe) - make sure you choose the option to add Ruby to Path
-You next need to get an historic version of Ruby Gems installed (v2.3.0) The latest version of Ruby Gems at the time of writing is version 2.4.7 which [doesn't work on windows.](https://github.com/rubygems/rubygems/issues/977)
+
+You next need to get an historic version of Ruby Gems installed (v2.3.0) 
+
+The latest version of Ruby Gems at the time of writing is version 2.4.7 which [doesn't work on windows.](https://github.com/rubygems/rubygems/issues/977)
 
 ### So you need to do this:
 
 Install the latest version of [RubyGems](https://rubygems.org/pages/download)
+
 download it from the link above and extract it to a permanent location.
+
 open a command prompt, `cd` to that directory
+
 type `ruby setup.rb` and hit enter.
+
 Downgrade the version of RubyGems to version 2.3.0.
+
 open a command prompt
+
 type `gem update --system 2.3.`0 and hit enter.
+
 You next need to install the Ruby Build tools
 
 Download DevKit from [here](https://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-64-4.7.2-20130224-1432-sfx.exe)
+
 [Instructions](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit#devkit-overview)
+
 Extract it to somewhere permanant
+
 open a command prompt
+
 cd to that directory
+
 type `ruby dk.rb init` and hit enter
+
 type `ruby dk.rb install` and hit enter
 
 After you configure your MySQL Server, in this case, I prefer MySQL 5.5,
+
 we can proceed our Redmine Installation;
+
 ### STEP 1;
+
 * Edit your config/database.yml file accordingly,
 * Edit your Gemfile, change source `https` to `http`
 
 ### STEP 2;
+
 * Prepare your MySQL database,
 
 You can now start with setting up Redmine, from the command prompt:
 
 ### STEP 3;
+
 * `gem install bundler`
 * add missing gems locally -> mimemagic, mysql2, rbpdf, nokogiri.
 * add your Gemfile `gem "sqlite3"`
@@ -46,6 +70,7 @@ You can now start with setting up Redmine, from the command prompt:
 `gem "activerecord-deprecated_finders", require: "active_record/deprecated_finders"`
 
 ### STEP 4;
+
 * `bundle install`
 * `bundle exec rake generate_secret_token`
 * `set RAILS_ENV=production`
@@ -56,9 +81,11 @@ You can now start with setting up Redmine, from the command prompt:
 * `bundle exec rails server webrick -e production` -> THIS IS FOR LOCALHOST TEST FOR OUR SETUP
 
 ### STEP 5; ADDITIONAL START COMMAND FOR ONLINE REDMINE SERVER
+
 * `bundle exec rails server webrick -e production -b 192.168.***.*** -p 3000` -> ***.*** fill your Network IP
 
 # Migration from Trac to Redmine
+
 This is our guide for migration process: [RedmineMigrate](http://www.redmine.org/projects/redmine/wiki/RedmineMigrate) 
 
 * Since we edit our Gemfile to add `gem "sqlite3"`, there must no need for locally installing sqlite, but if there is error, of course we can solve it by installing manually from local. `gem install sqlite3-1.3.12-x64-mingw32.gem`
