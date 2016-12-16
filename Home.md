@@ -8,7 +8,7 @@ So below is the installation procedure that works for Windows!
 [Install Ruby 1.9.3](https://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p648-x64.exe) - make sure you choose the option to add Ruby to Path
 You next need to get an historic version of Ruby Gems installed (v2.3.0) The latest version of Ruby Gems at the time of writing is version 2.4.7 which [doesn't work on windows.](https://github.com/rubygems/rubygems/issues/977)
 
-So you need to do this:
+### So you need to do this:
 
 Install the latest version of [RubyGems](https://rubygems.org/pages/download)
 download it from the link above and extract it to a permanent location.
@@ -28,22 +28,23 @@ type `ruby dk.rb install` and hit enter
 
 After you configure your MySQL Server, in this case, I prefer MySQL 5.5,
 we can proceed our Redmine Installation;
-STEP 1;
+### STEP 1;
 * Edit your config/database.yml file accordingly,
 * Edit your Gemfile, change source `https` to `http`
 
-STEP 2;
+### STEP 2;
 * Prepare your MySQL database,
 
 You can now start with setting up Redmine, from the command prompt:
 
-STEP 3;
+### STEP 3;
 * `gem install bundler`
 * add missing gems locally -> mimemagic, mysql2, rbpdf, nokogiri.
 * add your Gemfile `gem "sqlite3"`
-* add your Gemfile: `gem "activerecord-deprecated_finders", require: "active_record/deprecated_finders"`
+* add your Gemfile: 
+`gem "activerecord-deprecated_finders", require: "active_record/deprecated_finders"`
 
-STEP 4;
+### STEP 4;
 * `bundle install`
 * `bundle exec rake generate_secret_token`
 * `set RAILS_ENV=production`
@@ -53,32 +54,45 @@ STEP 4;
 * `bundle exec rake redmine:load_default_data`
 * `bundle exec rails server webrick -e production` -> THIS IS FOR LOCALHOST TEST FOR OUR SETUP
 
-STEP 5; ADDITIONAL START COMMAND FOR ONLINE REDMINE SERVER
-* `bundle exec rails server webrick -e production -b 192.168.2.180 -p 3000`
+### STEP 5; ADDITIONAL START COMMAND FOR ONLINE REDMINE SERVER
+* `bundle exec rails server webrick -e production -b 192.168.***.*** -p 3000` -> ***.*** fill your Network IP
 
 # Migration from Trac to Redmine
 This is our guide for migration process: [RedmineMigrate](http://www.redmine.org/projects/redmine/wiki/RedmineMigrate) 
 
-STEP 1;
 * Since we edit our Gemfile to add `gem "sqlite3"`, there must no need for locally installing sqlite, but if there is error, of course we can solve it by installing manually from local. `gem install sqlite3-1.3.12-x64-mingw32.gem`
 * `gem install sqlite3-ruby`
 * `rake redmine:migrate_from_trac RAILS_ENV="test"` -> or in our case, we can use "production" instead of "test"
 * Fill the necessary information needed as:
-`Trac directory []: /var/trac/myproject
-Trac database adapter (sqlite, sqlite3, mysql, postgresql) [sqlite]:
-Database encoding [UTF-8]:
-Target project identifier []: myproject`
+
+`Trac directory []: /var/trac/myproject`
+
+`Trac database adapter (sqlite, sqlite3, mysql, postgresql) [sqlite]:`
+
+`Database encoding [UTF-8]:`
+
+`Target project identifier []: myproject`
+
 * The expected result:
 
-> Migrating components..............................
-> Migrating milestones..............
-> Migrating custom fields.......
-> Migrating tickets.................................
-> Migrating wiki...........
+`Migrating components..............................`
 
-> Components: 29/30
-> Milestones: 14/14
-> Tickets: 1275/1275
-> Ticket files: 106/106
-> Custom values: 4409/4409
-> Wiki edits: 102/102
+`Migrating milestones..............`
+
+`Migrating custom fields.......`
+
+`Migrating tickets.................................`
+
+`Migrating wiki...........`
+
+`Components: 29/30`
+
+`Milestones: 14/14`
+
+`Tickets: 1275/1275`
+
+`Ticket files: 106/106`
+
+`Custom values: 4409/4409`
+
+`Wiki edits: 102/102`
