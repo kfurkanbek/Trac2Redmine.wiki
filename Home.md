@@ -125,6 +125,10 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 
 `Wiki edits: 102/102`
 
+### Some real result content:
+![Redmine3.1.1](i.imgur.com/lQ8nwCW.png)
+![Redmine3.3.1](http://i.imgur.com/4FD0yE7.png)
+
 # ISSUES
 
 * [Unable to start MySQL server](http://stackoverflow.com/questions/20166952/unable-to-start-mysql-server)
