@@ -154,4 +154,5 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 * https://lab.ozguryazilim.com.tr/redmine_plugins/redmine_file_bucket
 * https://lab.ozguryazilim.com.tr/redmine_plugins/redmine_timewatch
 
-[Plugin Source](http://plan.io/blog/post/142349004143/redmine-plugins-the-top-9-planio-approved-plugins)
+[Plan.io Source](http://plan.io/blog/post/142349004143/redmine-plugins-the-top-9-planio-approved-plugins)
+[OzgurYazılım Source](https://lab.ozguryazilim.com.tr/redmine_plugins/)
