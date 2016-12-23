@@ -146,8 +146,8 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 * https://github.com/planio-gmbh/RedminePlannerPlugin
 * https://github.com/planio-gmbh/clipboard_image_paste
 * https://github.com/planio-gmbh/redmine-slack
-* 
-* 
-* 
-* 
-* 
+* https://github.com/planio-gmbh/redmine_mentions
+* https://github.com/planio-gmbh/redmine_default_custom_query
+* https://github.com/giddie/redmine_default_assign
+
+[Source](http://plan.io/blog/post/142349004143/redmine-plugins-the-top-9-planio-approved-plugins)
