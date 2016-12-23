@@ -143,7 +143,6 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 
 * https://github.com/planio-gmbh/redmine-dmsf
 * https://github.com/planio-gmbh/redmine_people
-* https://github.com/planio-gmbh/RedminePlannerPlugin
 * https://github.com/planio-gmbh/clipboard_image_paste
 * https://github.com/planio-gmbh/redmine-slack
 * https://github.com/planio-gmbh/redmine_mentions
