@@ -149,5 +149,10 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 * https://github.com/planio-gmbh/redmine_mentions
 * https://github.com/planio-gmbh/redmine_default_custom_query
 * https://github.com/giddie/redmine_default_assign
+* https://github.com/two-pack/redmine_xls_export
+* https://lab.ozguryazilim.com.tr/redmine_plugins/redmine_mail_shaper/tree/master
+* https://lab.ozguryazilim.com.tr/redmine_plugins/redmine_default_assignee/tree/master
+* https://lab.ozguryazilim.com.tr/redmine_plugins/redmine_file_bucket
+* https://lab.ozguryazilim.com.tr/redmine_plugins/redmine_timewatch
 
 [Plugin Source](http://plan.io/blog/post/142349004143/redmine-plugins-the-top-9-planio-approved-plugins)
