@@ -28,7 +28,7 @@ Downgrade the version of RubyGems to version 2.3.0.
 
 open a command prompt
 
-type `gem update --system 2.3.`0 and hit enter.
+type `gem update --system 2.3.0` and hit enter.
 
 You next need to install the Ruby Build tools
 
