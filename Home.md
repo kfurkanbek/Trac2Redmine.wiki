@@ -164,3 +164,7 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 [Plan.io Source](http://plan.io/blog/post/142349004143/redmine-plugins-the-top-9-planio-approved-plugins)
 
 [OzgurYazilim Source](https://lab.ozguryazilim.com.tr/redmine_plugins/)
+
+### IMPORTANT NOTE FOR PLUGIN INSTALLATION
+* I had to edit most of the Gemfiles of the plugins (source 'https://rubygems.org' -> source '**http**://rubygems.org')
+* Also had to change the git sources to rubygems (git: 'https://github.com/***/***.git' -> source 'http://rubygems.org')
