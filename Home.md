@@ -139,7 +139,7 @@ This is our guide for migration process: [RedmineMigrate](http://www.redmine.org
 * [migrate_from_trac.rake dont work -> eLvErDe SOLUTION](http://www.redmine.org/issues/20943)
 * [Alternative Guide for Trac2Redmine](http://stackoverflow.com/questions/37924919/migrating-from-trac-to-redmine-trac2redmine)
 
-# PLUGINS
+# PLUGINS [*](http://www.redmine.org/projects/redmine/wiki/Plugins)
 
 * https://github.com/planio-gmbh/redmine-dmsf
 * https://github.com/planio-gmbh/redmine_people
