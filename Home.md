@@ -10,6 +10,8 @@ So below is the installation procedure that works for Windows!
 
 [Install Ruby 1.9.3](https://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.0.0-p648-x64.exe) - make sure you choose the option to add Ruby to Path
 
+(It is confirmed that Ruby 2.2.6 is also works)
+
 You next need to get an historic version of Ruby Gems installed (v2.3.0) 
 
 The latest version of Ruby Gems at the time of writing is version 2.4.7 which [doesn't work on windows.](https://github.com/rubygems/rubygems/issues/977)
